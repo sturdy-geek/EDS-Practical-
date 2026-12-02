@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sign in – Kiln</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="brand">
+        <p class="word">Kiln</p>
+        <p class="note">Sign in to check on an order or save your address.</p>
+      </header>
+
+      <main class="content">
+        <div class="form-wrap">
+          <h1 id="title">Sign in</h1>
+          <p class="lead" id="lead">Use the email you gave us at checkout.</p>
+
+          <form id="form" novalidate>
+            <div class="field" id="f-name" hidden>
+              <label for="name">Name</label>
+              <input type="text" id="name" autocomplete="name" />
+              <p class="msg" id="e-name"></p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" autocomplete="email" />
+              <p class="msg" id="e-email"></p>
+            </div>
+
+            <div class="field">
+              <label for="password">Password</label>
+              <input
+                type="password"
+                id="password"
+                autocomplete="current-password"
+              />
+              <p class="help" id="h-password" hidden>At least 8 characters.</p>
+              <p class="msg" id="e-password"></p>
+            </div>
+
+            <div class="field" id="f-confirm" hidden>
+              <label for="confirm">Repeat password</label>
+              <input type="password" id="confirm" autocomplete="new-password" />
+              <p class="msg" id="e-confirm"></p>
+            </div>
+
+            <div class="options">
+              <label class="inline"
+                ><input type="checkbox" id="show" /> Show password</label
+              >
+              <a href="#" id="forgot">Forgot your password?</a>
+            </div>
+
+            <button class="submit" type="submit" id="submit">Sign in</button>
+            <p class="result" id="result" role="status"></p>
+          </form>
+
+          <p class="swap" id="swap">
+            No account yet?
+            <button class="linkbtn" type="button" id="swap-btn">
+              Make one
+            </button>
+          </p>
+        </div>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
